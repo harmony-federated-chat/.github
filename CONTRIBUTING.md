@@ -1,5 +1,8 @@
 # Contributing
 
+This is the organisation-wide guide; a repository may add its own `CONTRIBUTING.md` (the harmony repository does, with
+its Rust checks). Each repository has its own `make check` or `npm test` and a CI workflow.
+
 ## Workflow
 
 - Develop test-first: write a failing test, then the code that makes it pass.
