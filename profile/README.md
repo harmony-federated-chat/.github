@@ -1,9 +1,10 @@
 # Harmony
 
-Community chat that only the members can read. Discord-style communities, channels and roles, every
-message end-to-end encrypted (MLS, post-quantum hybrid), federated over
-[polyproto](https://polyproto.org). An early test version: no security audit yet, please don't use it for anything
-sensitive.
+**Your community shouldn't belong to a company.** Harmony is group chat with communities, channels, roles and
+calls, like Discord. But only the members can read it, and people on different servers can be in the same
+community. [See what it fixes](https://github.com/harmony-federated-chat/harmony#what-it-fixes).
+
+An early test version: no outside security audit yet, please don't use it for anything sensitive.
 
 | Repository | What it is |
 |---|---|
