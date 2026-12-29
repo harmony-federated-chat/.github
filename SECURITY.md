@@ -5,4 +5,4 @@ Please report suspected vulnerabilities privately and do not open a public issue
 vulnerability reporting).
 
 Include a description, affected versions or commits, and reproduction steps if possible. Harmony
-is pre-alpha and has no supported releases yet.
+is an early test version: fixes go into the newest version only.
